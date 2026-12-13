@@ -17,7 +17,6 @@ export function buildExamples(): HTMLElement {
     el(
       'div',
       { class: 'section-head' },
-      el('p', { class: 'eyebrow' }, '03 · Practical examples'),
       el('h2', {}, w('What these numbers'), ' ', w('buy you')),
       el(
         'p',

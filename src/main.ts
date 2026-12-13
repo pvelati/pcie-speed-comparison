@@ -101,7 +101,6 @@ function heroSection() {
   return el(
     'section',
     { class: 'hero', id: 'top' },
-    el('p', { class: 'eyebrow' }, 'Bandwidth Atlas · a field guide to interface speeds'),
     el('h1', {}, 'PCIe Speed Explorer'),
     el(
       'p',

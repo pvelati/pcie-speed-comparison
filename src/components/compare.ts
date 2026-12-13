@@ -134,7 +134,6 @@ export function buildComparison(
     el(
       'div',
       { class: 'section-head' },
-      el('p', { class: 'eyebrow' }, '02 · Scale check'),
       el(
         'h2',
         {},
