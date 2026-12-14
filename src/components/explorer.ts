@@ -43,7 +43,6 @@ export function buildExplorer(onStateChange?: () => void): ExplorerHandle {
     el(
       'div',
       { class: 'section-head' },
-      el('p', { class: 'eyebrow' }, '01 · Interactive explorer'),
       el('h2', {}, w('PCIe bandwidth,'), ' ', w('generation by generation')),
       el(
         'p',
